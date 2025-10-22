@@ -1,19 +1,17 @@
-# 🧱 Configuring Firewall Interfaces with pfSense
+Configuring Firewall Interfaces with pfSense
 
-**Author:** John Tucker  
-**Category:** Network Security | Firewall Configuration | pfSense Administration  
-**Date Completed:** August 2022  
+By: John Tucker   
 
 ---
 
-## 🧠 Project Overview
+Project Overview
 This project demonstrates how to configure, verify, and secure firewall interfaces using **pfSense**, an open-source firewall and router platform.  
 
 Through this lab, I implemented multiple network zones (LAN, WAN, and DMZ), verified packet routing and security rules, and configured advanced features like **Split DNS** and **Secure Shell (SSH)** access for administrative control.
 
 ---
 
-## 🎯 Objectives
+Objectives
 - Plan and implement a **multi-interface firewall** setup (LAN, WAN, and DMZ)
 - Configure and test network communication between interfaces  
 - Verify firewall rules and ICMP responses for each zone  
@@ -23,7 +21,7 @@ Through this lab, I implemented multiple network zones (LAN, WAN, and DMZ), veri
 
 ---
 
-## 🧰 Tools & Technologies
+Tools & Technologies
 | Tool / Technology | Purpose |
 |-------------------|----------|
 | **pfSense Firewall** | Open-source firewall and routing platform used for configuration and testing |
@@ -32,18 +30,7 @@ Through this lab, I implemented multiple network zones (LAN, WAN, and DMZ), veri
 | **ICMP / Ping Tests** | Verified connectivity across LAN, WAN, and DMZ |
 | **Web Browser & pfSense WebGUI** | Managed and configured all firewall interfaces |
 
----
-
-## 📂 Repository Contents
-| File | Description |
-|------|-------------|
-| `Configuring Firewall Interfaces with pfSense.pdf` | Full lab documentation with screenshots and analysis |
-| `README.md` | Project overview and technical breakdown |
-| *(Optional)* `/screenshots/` | Interface configurations, DNS Resolver entries, and SSH sessions |
-
----
-
-## 🔧 Configuration Steps
+Configuration Steps
 
 ### 1. **Plan Physical Configuration**
 - Designed the LAN, WAN, and DMZ topology  
@@ -63,7 +50,7 @@ Through this lab, I implemented multiple network zones (LAN, WAN, and DMZ), veri
 
 ---
 
-## 🧩 Skills Demonstrated
+Skills Demonstrated
 - Firewall planning and multi-zone configuration  
 - pfSense WebGUI and command-line administration  
 - Split DNS implementation and DNS Resolver tuning  
@@ -73,7 +60,7 @@ Through this lab, I implemented multiple network zones (LAN, WAN, and DMZ), veri
 
 ---
 
-## 📊 Results Summary
+Results Summary
 - Successfully configured **LAN**, **WAN**, and **DMZ** interfaces in pfSense  
 - Verified secure network communication across interfaces  
 - Implemented **Split DNS** for proper name resolution  
@@ -81,21 +68,8 @@ Through this lab, I implemented multiple network zones (LAN, WAN, and DMZ), veri
 
 ---
 
-## 💡 Key Takeaways
+Key Takeaways
 - Proper firewall segmentation enhances both security and network manageability.  
 - pfSense offers enterprise-grade control through open-source flexibility.  
 - Split DNS and SSH hardening are critical to balancing security and accessibility.  
 
----
-
-## 🧾 License
-This project is provided for **educational and professional portfolio purposes**.  
-All testing was performed in a controlled lab environment.
-
----
-
-### 🌐 Author
-**John Tucker**  
-📧 [john.a.tucker11@gmail.com](mailto:john.a.tucker11@gmail.com)  
-🔗 [LinkedIn Profile (optional)](https://linkedin.com/in/your-profile)  
-💻 [GitHub Portfolio](https://github.com/your-username)
